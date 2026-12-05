@@ -1,1 +1,1 @@
-[tensor(7.9458), tensor(7.9440), tensor(7.9765), tensor(8.0271), tensor(8.0957), tensor(8.1428), tensor(8.2056), tensor(8.0665), tensor(8.1774), tensor(8.2292), tensor(8.2504)]
+[tensor(8.3942), tensor(8.4478), tensor(8.4838), tensor(8.5404), tensor(8.6206), tensor(8.7261), tensor(8.7668), tensor(8.7141), tensor(8.7035), tensor(8.6728), tensor(8.6833)]
